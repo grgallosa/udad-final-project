@@ -505,11 +505,11 @@
                 </figure>
               </div>
 
-              <!-- Playable Montage Music Player (YouTube Embed) -->
+              <!-- Playable Montage Music Player -->
               <div
                 class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-xl"
               >
-                <div class="mb-3 flex items-center justify-between gap-2">
+                <div class="mb-2.5 flex items-center justify-between gap-2">
                   <div class="flex items-center gap-2">
                     <span
                       class="inline-flex h-7 w-7 items-center justify-center rounded-md border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] text-[var(--color-accent)]"
@@ -534,15 +534,16 @@
                     Audio
                   </span>
                 </div>
-                <div class="aspect-video w-full overflow-hidden rounded-xl border border-[var(--color-border)] bg-black">
-                  <iframe
-                    class="h-full w-full"
-                    src="https://www.youtube.com/embed/Lq57ZfZpfu4"
-                    title="Night Ride Montage soundtrack"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                    allowfullscreen
-                  ></iframe>
-                </div>
+                <audio
+                  controls
+                  loop
+                  preload="metadata"
+                  class="garage-audio h-9 w-full"
+                  aria-label="Play Night Ride Montage background music"
+                >
+                  <source src="audio/montage.mp3" type="audio/mpeg" />
+                  Your browser does not support the audio element.
+                </audio>
               </div>
             </aside>
           </div>
