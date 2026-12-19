@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio of Gylle &ldquo;Dodoy&rdquo; — 20-year-old 2nd-year IT student from Ivisan, into street bike culture and clean web builds."
+    />
+    <title>Gylle &ldquo;Dodoy&rdquo; // Street &amp; Track Portfolio</title>
+
+    <!-- Google Fonts: Chakra Petch (motorsport display), Space Grotesk (body), JetBrains Mono (telemetry) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,600;0,700;1,700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN (required) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Minimal custom styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body
+    class="bg-asphalt-grid min-h-screen leading-relaxed selection:bg-[#ff2a3c] selection:text-white"
+  >
+    <!-- Skip link for keyboard accessibility -->
+    <a
+      href="#main-content"
+      class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-50 focus:rounded focus:bg-[#ffb800] focus:px-4 focus:py-2 focus:text-sm focus:font-bold focus:text-black"
+    >
+      Skip to main content
+    </a>
+
+    <!-- ================================================================
+         HEADER & NAVIGATION
+         ================================================================ -->
+    <header
+      class="sticky top-0 z-40 border-b border-[var(--color-border)] bg-[var(--color-bg)]/90 backdrop-blur-md"
+    >
+      <!-- Top racing stripe -->
+      <div class="bg-hazard-stripe h-1 w-full" aria-hidden="true"></div>
+
+      <div class="mx-auto flex max-w-5xl items-center justify-between px-4 py-3 sm:px-8 sm:py-3.5">
+        <!-- Brand / Garage Tag -->
+        <a
+          href="#top"
+          class="font-display flex items-center gap-2 text-base font-bold uppercase tracking-wider text-[var(--color-ink)] transition-colors hover:text-[var(--color-amber)] sm:gap-2.5 sm:text-lg"
+        >
+          <span
+            class="inline-block -skew-x-12 bg-[var(--color-accent)] px-2 py-0.5 text-xs font-bold tracking-widest text-white"
+          >
+            01
+          </span>
+          <span>Dodoy</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary navigation" class="hidden md:block">
+          <ul
+            class="font-mono-label flex items-center gap-7 text-xs font-medium uppercase tracking-widest text-[var(--color-ink-muted)]"
+          >
+            <li>
+              <a href="#intro-video" class="transition-colors hover:text-[var(--color-ink)]">
+                Intro
+              </a>
+            </li>
+            <li>
+              <a href="#about" class="transition-colors hover:text-[var(--color-ink)]">
+                About
+              </a>
+            </li>
+            <li>
+              <a href="#skills" class="transition-colors hover:text-[var(--color-ink)]">
+                Specs
+              </a>
+            </li>
+            <li>
+              <a href="#projects" class="transition-colors hover:text-[var(--color-ink)]">
+                Builds
+              </a>
+            </li>
+            <li>
+              <a
+                href="#contact"
+                class="inline-block -skew-x-12 bg-[var(--color-accent)] px-4 py-2 font-bold text-white transition-colors hover:bg-[var(--color-amber)] hover:text-black"
+              >
+                <span class="inline-block skew-x-12">Pit Lane</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Mobile Navigation (pure HTML/CSS, no JavaScript needed) -->
+        <details class="mobile-nav relative md:hidden">
+          <summary
+            aria-label="Toggle navigation menu"
+            class="flex h-8 w-8 cursor-pointer items-center justify-center rounded-md border border-[var(--color-border)] bg-[var(--color-surface)] text-[var(--color-ink)]"
+          >
+            <svg
+              class="icon-open h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+            <svg
+              class="icon-close h-4 w-4"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <line x1="6" y1="6" x2="18" y2="18" />
+              <line x1="18" y1="6" x2="6" y2="18" />
+            </svg>
+          </summary>
+
+          <nav
+            aria-label="Mobile navigation"
+            class="absolute right-0 mt-2 w-44 rounded-lg border border-[var(--color-border)] bg-[var(--color-surface)] p-1.5 shadow-2xl"
+          >
+            <ul class="font-mono-label flex flex-col text-[11px] uppercase tracking-wider text-[var(--color-ink)]">
+              <li>
+                <a
+                  href="#intro-video"
+                  class="block rounded-md px-3 py-2 transition-colors hover:bg-[var(--color-surface-alt)]"
+                >
+                  01 / Video Intro
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="block rounded-md px-3 py-2 transition-colors hover:bg-[var(--color-surface-alt)]"
+                >
+                  02 / About Me
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#skills"
+                  class="block rounded-md px-3 py-2 transition-colors hover:bg-[var(--color-surface-alt)]"
+                >
+                  03 / Skills &amp; Specs
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#projects"
+                  class="block rounded-md px-3 py-2 transition-colors hover:bg-[var(--color-surface-alt)]"
+                >
+                  04 / Builds
+                </a>
+              </li>
+              <li class="mt-1 border-t border-[var(--color-border)] pt-1">
+                <a
+                  href="#contact"
+                  class="block rounded-md bg-[var(--color-accent)] px-3 py-2 text-center font-bold text-white transition-colors hover:bg-[var(--color-amber)] hover:text-black"
+                >
+                  Contact
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- ==============================================================
+           1. HERO SECTION
+           ============================================================== -->
+      <section id="top" class="relative overflow-hidden py-10 sm:py-16 lg:py-24">
+        <div
+          class="mx-auto grid max-w-5xl items-center gap-8 px-4 sm:gap-12 sm:px-8 md:grid-cols-12 md:gap-10"
+        >
+          <!-- Intro Copy -->
+          <div class="animate-fade-up md:col-span-7">
+            <!-- Starting Tree Status Badge -->
+            <div
+              class="mb-4 inline-flex items-center gap-2 rounded-full border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-0.5 sm:mb-6 sm:gap-3 sm:px-4 sm:py-1.5"
+            >
+              <span class="flex items-center gap-1 sm:gap-1.5" aria-hidden="true">
+                <span class="h-1.5 w-1.5 rounded-full bg-[var(--color-amber)] sm:h-2 sm:w-2"></span>
+                <span class="h-1.5 w-1.5 rounded-full bg-[var(--color-amber)] sm:h-2 sm:w-2"></span>
+                <span class="h-1.5 w-1.5 rounded-full bg-[var(--color-green)] shadow-[0_0_8px_#22c55e] sm:h-2 sm:w-2"></span>
+              </span>
+              <span class="font-mono-label text-[9px] uppercase tracking-wider text-[var(--color-ink-muted)] sm:text-[11px] sm:tracking-widest">
+                Staged &amp; Ready &middot; Ivisan
+              </span>
+            </div>
+
+            <h1
+              class="font-display text-3xl font-bold uppercase italic leading-[1.06] tracking-tight text-[var(--color-ink)] sm:text-5xl lg:text-6xl"
+            >
+              Built for the street.
+              <span class="mt-1 block text-[var(--color-accent)]">I&rsquo;m Gylle &ldquo;Dodoy&rdquo;.</span>
+            </h1>
+
+            <!-- One-line introduction -->
+            <p
+              class="mt-4 max-w-xl text-sm leading-relaxed text-[var(--color-ink-muted)] sm:mt-5 sm:text-lg"
+            >
+              20-year-old 2nd-year IT student from Ivisan. Off the screen, I live for street bike
+              builds and night runs&mdash;on screen, I build clean, fast websites.
+            </p>
+
+            <!-- Action Buttons -->
+            <div class="mt-6 flex flex-wrap items-center gap-3 sm:mt-8 sm:gap-4">
+              <a
+                href="#projects"
+                class="glow-redline inline-flex -skew-x-12 items-center gap-2 bg-[var(--color-accent)] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[var(--color-accent-dark)] sm:px-6 sm:py-3.5 sm:text-sm"
+              >
+                <span class="inline-flex skew-x-12 items-center gap-2">
+                  View Builds
+                  <svg
+                    class="h-3.5 w-3.5 sm:h-4 sm:w-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.5"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <line x1="5" y1="12" x2="19" y2="12" />
+                    <polyline points="12 5 19 12 12 19" />
+                  </svg>
+                </span>
+              </a>
+
+              <a
+                href="#intro-video"
+                class="inline-flex -skew-x-12 items-center gap-2 border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[var(--color-ink)] transition-colors hover:border-[var(--color-amber)] hover:text-[var(--color-amber)] sm:px-6 sm:py-3.5 sm:text-sm"
+              >
+                <span class="inline-block skew-x-12">Watch 30s Intro</span>
+              </a>
+            </div>
+
+            <!-- Telemetry Strip -->
+            <dl
+              class="mt-8 grid max-w-md grid-cols-3 gap-3 border-t border-[var(--color-border)] pt-5 sm:mt-10 sm:gap-4 sm:pt-6"
+            >
+              <div>
+                <dt class="font-mono-label text-[10px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Age
+                </dt>
+                <dd class="font-display mt-0.5 text-base font-bold text-[var(--color-ink)] sm:text-lg">
+                  20 Yrs
+                </dd>
+              </div>
+              <div>
+                <dt class="font-mono-label text-[10px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Course
+                </dt>
+                <dd class="font-display mt-0.5 text-base font-bold text-[var(--color-amber)] sm:text-lg">
+                  2nd Yr IT
+                </dd>
+              </div>
+              <div>
+                <dt class="font-mono-label text-[10px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Hometown
+                </dt>
+                <dd class="font-display mt-0.5 text-base font-bold text-[var(--color-ink)] sm:text-lg">
+                  Ivisan
+                </dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Profile Picture Card -->
+          <div class="animate-fade-up animate-delay-1 mx-auto w-full max-w-[260px] sm:max-w-sm md:col-span-5">
+            <div class="relative">
+              <!-- Checkered / Red corner accent -->
+              <div
+                class="bg-checkered absolute -right-2 -bottom-2 h-full w-full rounded-2xl border border-[var(--color-border)] sm:-right-3 sm:-bottom-3"
+                aria-hidden="true"
+              ></div>
+              <figure
+                class="relative overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-2 shadow-2xl sm:p-2.5"
+              >
+                <!-- Profile photo -->
+                <img
+                  src="images/profile.jpg"
+                  alt="Portrait of Gylle &ldquo;Dodoy&rdquo; in a white collared shirt against a dark studio background"
+                  width="480"
+                  height="560"
+                  class="aspect-[6/7] w-full rounded-xl object-cover object-top"
+                />
+                <figcaption
+                  class="font-mono-label mt-2.5 flex items-center justify-between px-1.5 text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)]"
+                >
+                  <span class="text-[var(--color-ink)]">Rider // Gylle &ldquo;Dodoy&rdquo;</span>
+                  <span class="text-[var(--color-amber)]">No. 01</span>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================================
+           2. VIDEO INTRODUCTION (30 SECONDS MAX)
+           ============================================================== -->
+      <section
+        id="intro-video"
+        class="scroll-mt-20 border-t border-[var(--color-border)] bg-[var(--color-surface)]/80 py-12 sm:py-16 lg:py-20"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-8">
+          <div class="mb-6 flex flex-col gap-2 sm:mb-8 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
+            <div>
+              <p
+                class="font-mono-label text-[11px] font-bold uppercase tracking-widest text-[var(--color-accent)] sm:text-xs"
+              >
+                01 // Start Line
+              </p>
+              <h2 class="font-display mt-1.5 text-2xl font-bold uppercase italic tracking-tight sm:text-3xl lg:text-4xl">
+                30-Second Roll Out
+              </h2>
+            </div>
+            <p class="max-w-md text-sm text-[var(--color-ink-muted)]">
+              Quick intro, my setup, and a 20-second walk through my favorite build.
+            </p>
+          </div>
+
+          <div
+            class="overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg)] p-2.5 shadow-2xl sm:p-3.5"
+          >
+            <!--
+              OPTION A (default): Local compressed MP4 saved at videos/intro.mp4
+              Drop your 30-second video into the videos/ folder as intro.mp4.
+            -->
+            <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
+              <video
+                controls
+                preload="metadata"
+                poster="images/video-poster.svg"
+                class="h-full w-full object-cover"
+              >
+                <source src="videos/intro.mp4" type="video/mp4" />
+                Your browser does not support the video tag. You can
+                <a href="videos/intro.mp4" class="underline">download the intro video here</a>.
+              </video>
+            </div>
+
+            <!--
+              OPTION B: Prefer a YouTube embed instead?
+              Comment out the <div ...><video>...</video></div> block above
+              and uncomment the block below with your own YouTube video ID.
+
+              <div class="relative aspect-video w-full overflow-hidden rounded-xl bg-black">
+                <iframe
+                  class="h-full w-full"
+                  src="https://www.youtube.com/embed/YOUR_VIDEO_ID"
+                  title="30-second video introduction by Your Name"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen
+                ></iframe>
+              </div>
+            -->
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================================
+           3. ABOUT ME SECTION
+           ============================================================== -->
+      <section
+        id="about"
+        class="scroll-mt-20 border-t border-[var(--color-border)] py-12 sm:py-16 lg:py-20"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-8">
+          <p
+            class="font-mono-label text-[11px] font-bold uppercase tracking-widest text-[var(--color-accent)] sm:text-xs"
+          >
+            02 // Rider Profile
+          </p>
+          <h2 class="font-display mt-1.5 text-2xl font-bold uppercase italic tracking-tight sm:text-3xl lg:text-4xl">
+            From Street Bikes to Clean Code
+          </h2>
+
+          <div class="mt-7 grid gap-8 sm:mt-10 lg:grid-cols-12 lg:gap-12">
+            <!-- Personal Story -->
+            <div class="space-y-4 text-sm leading-7 text-[var(--color-ink-muted)] sm:space-y-5 sm:text-base lg:col-span-7">
+              <p>
+                I&rsquo;m <strong class="font-semibold text-[var(--color-ink)]">Gylle</strong>,
+                though most people around <strong class="font-semibold text-[var(--color-ink)]">Ivisan</strong>
+                know me as <strong class="font-semibold text-[var(--color-ink)]">&ldquo;Dodoy.&rdquo;</strong>
+                I&rsquo;m 20 and currently in my 2nd year as an IT student. Growing up around street
+                bikes&mdash;and having been out at street racing a couple of times already&mdash;taught
+                me to appreciate setups that are stripped down, dialed in, and built to perform.
+              </p>
+              <p>
+                That same mindset pulled me into web development. Coding feels a lot like tuning a
+                bike: cut out the dead weight, test every part until nothing breaks on mobile, and
+                make sure the finished build looks sharp even when it&rsquo;s parked.
+              </p>
+              <p>
+                Right now I&rsquo;m focused on sharpening my front-end fundamentals and shipping
+                clean, fast pages&mdash;bringing a bit of that street-bike grit to every project I
+                put together.
+              </p>
+
+              <!-- Personal motto -->
+              <blockquote
+                class="mt-6 rounded-xl border-l-4 border-[var(--color-amber)] bg-[var(--color-surface)] px-5 py-4"
+              >
+                <p class="font-display text-lg font-semibold italic text-[var(--color-ink)]">
+                  &ldquo;Clean lines, zero fluff, full send.&rdquo;
+                </p>
+                <footer class="font-mono-label mt-1.5 text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  &mdash; Garage Rule #1
+                </footer>
+              </blockquote>
+            </div>
+
+            <!-- "Currently into..." Spec Sheet Card -->
+            <aside class="lg:col-span-5">
+              <div
+                class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 shadow-xl sm:p-7"
+              >
+                <div class="flex items-center justify-between border-b border-[var(--color-border)] pb-4">
+                  <div>
+                    <h3 class="font-display text-xl font-bold uppercase tracking-wide text-[var(--color-ink)]">
+                      Garage Log
+                    </h3>
+                    <p class="text-xs text-[var(--color-ink-muted)]">
+                      What&rsquo;s in rotation right now
+                    </p>
+                  </div>
+                  <span
+                    class="font-mono-label rounded bg-[var(--color-amber-soft)] px-2.5 py-1 text-[11px] font-bold uppercase text-[var(--color-amber)]"
+                  >
+                    Live
+                  </span>
+                </div>
+
+                <dl class="mt-4 divide-y divide-[var(--color-border)] text-sm">
+                  <div class="flex items-start justify-between gap-4 py-3.5 first:pt-2">
+                    <dt class="font-mono-label text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)]">
+                      Hometown
+                    </dt>
+                    <dd class="text-right font-medium text-[var(--color-ink)]">
+                      Ivisan, Capiz
+                    </dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-4 py-3.5">
+                    <dt class="font-mono-label text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)]">
+                      Scene
+                    </dt>
+                    <dd class="text-right font-medium text-[var(--color-ink)]">
+                      Street Bikes &amp; Drag Runs
+                    </dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-4 py-3.5">
+                    <dt class="font-mono-label text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)]">
+                      Track Time
+                    </dt>
+                    <dd class="text-right font-medium text-[var(--color-ink)]">
+                      Street racing &amp; night rides
+                    </dd>
+                  </div>
+                  <div class="flex items-start justify-between gap-4 py-3.5 last:pb-0">
+                    <dt class="font-mono-label text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)]">
+                      Status
+                    </dt>
+                    <dd class="text-right font-medium text-[var(--color-ink)]">
+                      2nd Year IT Student
+                    </dd>
+                  </div>
+                </dl>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================================
+           4. SKILLS / TOOLS SECTION
+           ============================================================== -->
+      <section
+        id="skills"
+        class="scroll-mt-20 border-t border-[var(--color-border)] bg-[var(--color-surface)]/80 py-12 sm:py-16 lg:py-20"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-8">
+          <div class="mb-7 flex flex-col gap-2 sm:mb-10 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
+            <div>
+              <p
+                class="font-mono-label text-[11px] font-bold uppercase tracking-widest text-[var(--color-accent)] sm:text-xs"
+              >
+                03 // Spec Sheet
+              </p>
+              <h2 class="font-display mt-1.5 text-2xl font-bold uppercase italic tracking-tight sm:text-3xl lg:text-4xl">
+                Tools Under the Hood
+              </h2>
+            </div>
+            <p class="max-w-md text-sm text-[var(--color-ink-muted)]">
+              The actual stack I use to design, build, and ship.
+            </p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <!-- Category 1: Design -->
+            <div
+              class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg)] p-6 transition-colors hover:border-[var(--color-accent)]"
+            >
+              <div class="mb-4 flex items-center justify-between">
+                <div
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] text-[var(--color-accent)]"
+                  aria-hidden="true"
+                >
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 19l7-7 3 3-7 7-3-3z" />
+                    <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z" />
+                    <path d="M2 2l7.586 7.586" />
+                  </svg>
+                </div>
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Body &amp; Livery
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold uppercase text-[var(--color-ink)]">Design</h3>
+              <p class="mt-1 text-sm text-[var(--color-ink-muted)]">
+                Layouts, typography, and street-inspired visual systems.
+              </p>
+              <ul class="font-mono-label mt-5 flex flex-wrap gap-2 text-xs">
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Figma</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Canva</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Wireframing</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">UI Styling</li>
+              </ul>
+            </div>
+
+            <!-- Category 2: Front-End -->
+            <div
+              class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg)] p-6 transition-colors hover:border-[var(--color-amber)]"
+            >
+              <div class="mb-4 flex items-center justify-between">
+                <div
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] text-[var(--color-accent)]"
+                  aria-hidden="true"
+                >
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="16 18 22 12 16 6" />
+                    <polyline points="8 6 2 12 8 18" />
+                  </svg>
+                </div>
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Drivetrain
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold uppercase text-[var(--color-ink)]">Front-End</h3>
+              <p class="mt-1 text-sm text-[var(--color-ink-muted)]">
+                Fast, responsive pages built to handle any screen width.
+              </p>
+              <ul class="font-mono-label mt-5 flex flex-wrap gap-2 text-xs">
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">HTML5</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">CSS3</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Tailwind CSS</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Responsive UI</li>
+              </ul>
+            </div>
+
+            <!-- Category 3: Tools & Workflow -->
+            <div
+              class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-bg)] p-6 transition-colors hover:border-[var(--color-ink-muted)]"
+            >
+              <div class="mb-4 flex items-center justify-between">
+                <div
+                  class="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] text-[var(--color-accent)]"
+                  aria-hidden="true"
+                >
+                  <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="3" width="20" height="14" rx="2" ry="2" />
+                    <line x1="8" y1="21" x2="16" y2="21" />
+                    <line x1="12" y1="17" x2="12" y2="21" />
+                  </svg>
+                </div>
+                <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                  Pit Crew
+                </span>
+              </div>
+              <h3 class="font-display text-xl font-bold uppercase text-[var(--color-ink)]">
+                Tools &amp; Basics
+              </h3>
+              <p class="mt-1 text-sm text-[var(--color-ink-muted)]">
+                Version control, deployment, and everyday dev workflow.
+              </p>
+              <ul class="font-mono-label mt-5 flex flex-wrap gap-2 text-xs">
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">VS Code</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Git &amp; GitHub</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Vercel</li>
+                <li class="rounded border border-[var(--color-border)] bg-[var(--color-surface)] px-2.5 py-1 text-[var(--color-ink)]">Java / Python</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================================
+           5. PROJECTS SECTION (AT LEAST 3 PROJECTS)
+           ============================================================== -->
+      <section
+        id="projects"
+        class="scroll-mt-20 border-t border-[var(--color-border)] py-12 sm:py-16 lg:py-20"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-8">
+          <div class="mb-7 flex flex-col gap-2 sm:mb-10 sm:flex-row sm:items-end sm:justify-between sm:gap-3">
+            <div>
+              <p
+                class="font-mono-label text-[11px] font-bold uppercase tracking-widest text-[var(--color-accent)] sm:text-xs"
+              >
+                04 // Track Record
+              </p>
+              <h2 class="font-display mt-1.5 text-2xl font-bold uppercase italic tracking-tight sm:text-3xl lg:text-4xl">
+                Featured Builds
+              </h2>
+            </div>
+            <p class="max-w-md text-sm text-[var(--color-ink-muted)]">
+              Three builds from my coursework and personal practice.
+            </p>
+          </div>
+
+          <div class="grid gap-6 md:grid-cols-3">
+            <!-- Project 1: Google Drive Project -->
+            <article
+              class="flex flex-col justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 shadow-xl transition-colors hover:border-[var(--color-accent)] sm:p-6"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="font-mono-label inline-block rounded border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[var(--color-accent)]"
+                  >
+                    Build 01
+                  </span>
+                  <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                    Drive Files
+                  </span>
+                </div>
+                <h3 class="font-display mt-4 text-xl font-bold uppercase text-[var(--color-ink)]">
+                  IT Coursework &amp; Project Archive
+                </h3>
+                <p class="mt-2.5 text-sm leading-6 text-[var(--color-ink-muted)]">
+                  A collection of project files, builds, and documentation from my IT coursework
+                  stored in Google Drive.
+                </p>
+                <div class="mt-4">
+                  <a
+                    href="https://drive.google.com/drive/folders/1yv4_Z-aQrcyTdn10LShZzcrcUaw8Vxo-?usp=sharing"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-mono-label inline-flex items-center gap-1.5 rounded border border-[var(--color-accent)]/40 bg-[var(--color-accent-soft)] px-3 py-1.5 text-[11px] font-bold uppercase tracking-wider text-[var(--color-ink)] transition-colors hover:bg-[var(--color-accent)] hover:text-white"
+                  >
+                    Open Drive Folder &nearr;
+                  </a>
+                </div>
+              </div>
+
+              <div class="mt-6 border-t border-[var(--color-border)] pt-4">
+                <p class="text-xs text-[var(--color-ink-muted)]">
+                  <span class="font-semibold text-[var(--color-ink)]">Role:</span> Developer
+                  &amp; Contributor
+                </p>
+                <ul class="mt-3 flex flex-wrap gap-2" aria-label="Tools used">
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">HTML / CSS</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">VS Code</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">Google Drive</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 2: This Portfolio -->
+            <article
+              class="flex flex-col justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 shadow-xl transition-colors hover:border-[var(--color-accent)] sm:p-6"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="font-mono-label inline-block rounded border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[var(--color-accent)]"
+                  >
+                    Build 02
+                  </span>
+                  <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                    Live Site
+                  </span>
+                </div>
+                <h3 class="font-display mt-4 text-xl font-bold uppercase text-[var(--color-ink)]">
+                  Street &amp; Track Portfolio
+                </h3>
+                <p class="mt-2.5 text-sm leading-6 text-[var(--color-ink-muted)]">
+                  This one-page portfolio&mdash;designed around my street-bike and drag-racing
+                  vibe with an asphalt-dark palette, custom typography, and responsive mobile
+                  layout.
+                </p>
+              </div>
+
+              <div class="mt-6 border-t border-[var(--color-border)] pt-4">
+                <p class="text-xs text-[var(--color-ink-muted)]">
+                  <span class="font-semibold text-[var(--color-ink)]">Role:</span> Solo Designer
+                  &amp; Developer
+                </p>
+                <ul class="mt-3 flex flex-wrap gap-2" aria-label="Tools used">
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">HTML5</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">Tailwind CSS</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">Custom CSS</li>
+                </ul>
+              </div>
+            </article>
+
+            <!-- Project 3: Smart Campus IT Support Prototype -->
+            <article
+              class="flex flex-col justify-between rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-5 shadow-xl transition-colors hover:border-[var(--color-accent)] sm:p-6"
+            >
+              <div>
+                <div class="flex items-center justify-between gap-2">
+                  <span
+                    class="font-mono-label inline-block rounded border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] px-2.5 py-1 text-[11px] font-bold uppercase tracking-wider text-[var(--color-accent)]"
+                  >
+                    Build 03
+                  </span>
+                  <span class="font-mono-label text-[11px] uppercase tracking-widest text-[var(--color-ink-muted)]">
+                    Group Build
+                  </span>
+                </div>
+                <h3 class="font-display mt-4 text-xl font-bold uppercase text-[var(--color-ink)]">
+                  Smart Campus IT Support Prototype
+                </h3>
+                <p class="mt-2.5 text-sm leading-6 text-[var(--color-ink-muted)]">
+                  A group prototype for a campus IT helpdesk system where students and faculty
+                  can submit Wi-Fi or lab hardware tickets and track live repair status.
+                </p>
+              </div>
+
+              <div class="mt-6 border-t border-[var(--color-border)] pt-4">
+                <p class="text-xs text-[var(--color-ink-muted)]">
+                  <span class="font-semibold text-[var(--color-ink)]">Role:</span> Group Project
+                  &mdash; UI &amp; Front-End
+                </p>
+                <ul class="mt-3 flex flex-wrap gap-2" aria-label="Tools used">
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">Figma</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">HTML / CSS</li>
+                  <li class="font-mono-label rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-2.5 py-1 text-[11px] text-[var(--color-ink)]">Prototype</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==============================================================
+           6. CONTACT SECTION
+           ============================================================== -->
+      <section
+        id="contact"
+        class="scroll-mt-20 border-t border-[var(--color-border)] py-12 sm:py-16 lg:py-20"
+      >
+        <div class="mx-auto max-w-5xl px-4 sm:px-8">
+          <div
+            class="relative overflow-hidden rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] px-5 py-9 text-center shadow-2xl sm:px-12 sm:py-16"
+          >
+            <div class="bg-hazard-stripe absolute top-0 left-0 h-1.5 w-full" aria-hidden="true"></div>
+
+            <p class="font-mono-label text-[11px] font-bold uppercase tracking-widest text-[var(--color-amber)] sm:text-xs">
+              05 // Pit Lane
+            </p>
+            <h2 class="font-display mt-2.5 text-2xl font-bold uppercase italic tracking-tight sm:mt-3 sm:text-3xl lg:text-4xl">
+              Pull Up &amp; Say Hi
+            </h2>
+            <p class="mx-auto mt-3 max-w-lg text-sm leading-6 text-[var(--color-ink-muted)] sm:mt-4 sm:text-base">
+              Always down to team up on a web build, talk street bikes, or connect with fellow IT
+              students. Hit my inbox anytime.
+            </p>
+
+            <div class="mt-6 sm:mt-8">
+              <a
+                href="mailto:gylle.dodoy@example.com"
+                class="glow-redline inline-flex -skew-x-12 items-center gap-2 bg-[var(--color-accent)] px-5 py-3 text-xs font-bold uppercase tracking-wider text-white transition-colors hover:bg-[var(--color-accent-dark)] sm:gap-2.5 sm:px-7 sm:py-3.5 sm:text-sm"
+              >
+                <span class="inline-flex skew-x-12 items-center gap-2.5">
+                  <svg
+                    class="h-4 w-4"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                    <polyline points="22,6 12,13 2,6" />
+                  </svg>
+                  gylle.dodoy@example.com
+                </span>
+              </a>
+            </div>
+
+            <!-- Social Links -->
+            <ul class="font-mono-label mt-8 flex flex-wrap items-center justify-center gap-3 text-xs uppercase tracking-wider">
+              <li>
+                <a
+                  href="https://github.com/yourusername"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-2 text-[var(--color-ink)] transition-colors hover:border-[var(--color-amber)] hover:text-[var(--color-amber)]"
+                >
+                  GitHub
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com/in/yourusername"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-2 text-[var(--color-ink)] transition-colors hover:border-[var(--color-amber)] hover:text-[var(--color-amber)]"
+                >
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com/yourusername"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 rounded border border-[var(--color-border)] bg-[var(--color-bg)] px-4 py-2 text-[var(--color-ink)] transition-colors hover:border-[var(--color-amber)] hover:text-[var(--color-amber)]"
+                >
+                  Instagram
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================================================================
+         FOOTER
+         ================================================================ -->
+    <footer class="border-t border-[var(--color-border)] py-8">
+      <div
+        class="font-mono-label mx-auto flex max-w-5xl flex-col items-center justify-between gap-3 px-5 text-[11px] uppercase tracking-wider text-[var(--color-ink-muted)] sm:flex-row sm:px-8"
+      >
+        <p>&copy; 2026 Gylle &ldquo;Dodoy&rdquo; // Built with HTML &amp; Tailwind CSS</p>
+        <a href="#top" class="font-bold text-[var(--color-ink)] transition-colors hover:text-[var(--color-amber)]">
+          Back to Start &uarr;
+        </a>
+      </div>
+    </footer>
+  </body>
+</html>

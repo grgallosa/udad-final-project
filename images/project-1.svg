@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" width="800" height="540" role="img" aria-label="Build 01 placeholder">
+  <rect width="800" height="540" fill="#101216"/>
+  <rect x="84" y="72" width="632" height="396" rx="14" fill="#181b21" stroke="#2c313c" stroke-width="2"/>
+  <rect x="84" y="72" width="632" height="42" rx="14" fill="#1f232b"/>
+  <circle cx="114" cy="93" r="6" fill="#ff2a3c"/>
+  <circle cx="134" cy="93" r="6" fill="#ffb800"/>
+  <circle cx="154" cy="93" r="6" fill="#22c55e"/>
+  <rect x="124" y="150" width="240" height="22" rx="4" fill="#ff2a3c" opacity="0.85"/>
+  <rect x="124" y="190" width="540" height="12" rx="4" fill="#2c313c"/>
+  <rect x="124" y="214" width="420" height="12" rx="4" fill="#2c313c"/>
+  <rect x="124" y="260" width="256" height="156" rx="10" fill="#121418" stroke="#ff2a3c" stroke-opacity="0.4"/>
+  <rect x="412" y="260" width="256" height="156" rx="10" fill="#121418" stroke="#ffb800" stroke-opacity="0.4"/>
+  <text x="400" y="504" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#9ca3af">REPLACE WITH SCREENSHOT: BUILD 01</text>
+</svg>

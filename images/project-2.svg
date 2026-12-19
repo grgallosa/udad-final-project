@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Build 02 placeholder">
+  <rect width="800" height="500" fill="#101216"/>
+  <rect x="110" y="64" width="580" height="360" rx="14" fill="#181b21" stroke="#2c313c" stroke-width="2"/>
+  <rect x="154" y="114" width="200" height="20" rx="4" fill="#ffb800" opacity="0.85"/>
+  <rect x="154" y="156" width="492" height="66" rx="8" fill="#121418" stroke="#2c313c"/>
+  <rect x="154" y="238" width="492" height="66" rx="8" fill="#121418" stroke="#2c313c"/>
+  <rect x="154" y="320" width="320" height="58" rx="8" fill="#121418" stroke="#2c313c"/>
+  <text x="400" y="464" text-anchor="middle" font-family="ui-monospace, monospace" font-size="14" fill="#ffb800">REPLACE WITH SCREENSHOT: BUILD 02</text>
+</svg>

@@ -1,0 +1,140 @@
+/* ==========================================================================
+   Custom Styles — Street / Drag Racing Portfolio Theme
+   Holds theme variables, custom fonts, motorsport textures, and subtle motion.
+   ========================================================================== */
+
+:root {
+  /* Asphalt & Garage Palette */
+  --color-bg: #0b0c0e;
+  --color-surface: #14161a;
+  --color-surface-alt: #1b1e24;
+  --color-ink: #f4f4f0;
+  --color-ink-muted: #9ca3af;
+  --color-border: #282c34;
+
+  /* Street / Drag Strip Accents */
+  --color-accent: #ff2a3c;
+  --color-accent-dark: #d91b2c;
+  --color-accent-soft: rgba(255, 42, 60, 0.14);
+  --color-amber: #ffb800;
+  --color-amber-soft: rgba(255, 184, 0, 0.14);
+  --color-green: #22c55e;
+
+  /* Typography */
+  --font-display: "Chakra Petch", system-ui, sans-serif;
+  --font-sans: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-label {
+  font-family: var(--font-mono);
+}
+
+/* Subtle asphalt grid background */
+.bg-asphalt-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+/* Diagonal pit-lane hazard stripe accent */
+.bg-hazard-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-accent),
+    var(--color-accent) 10px,
+    #14161a 10px,
+    #14161a 20px
+  );
+}
+
+/* Subtle checkered strip */
+.bg-checkered {
+  background-image:
+    linear-gradient(45deg, #232730 25%, transparent 25%),
+    linear-gradient(-45deg, #232730 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #232730 75%),
+    linear-gradient(-45deg, transparent 75%, #232730 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0;
+}
+
+/* Redline glow on primary CTA */
+.glow-redline {
+  box-shadow: 0 0 24px rgba(255, 42, 60, 0.35);
+}
+
+/* Pure-CSS mobile navigation disclosure (<details> / <summary>) */
+.mobile-nav > summary {
+  list-style: none;
+}
+
+.mobile-nav > summary::-webkit-details-marker {
+  display: none;
+}
+
+.mobile-nav .icon-close {
+  display: none;
+}
+
+.mobile-nav[open] .icon-open {
+  display: none;
+}
+
+.mobile-nav[open] .icon-close {
+  display: block;
+}
+
+/* Entrance animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s ease-out both;
+}
+
+.animate-delay-1 {
+  animation-delay: 0.1s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .animate-fade-up {
+    animation: none;
+  }
+}
+
+/* Accessible keyboard focus ring */
+:focus-visible {
+  outline: 2px solid var(--color-amber);
+  outline-offset: 3px;
+}

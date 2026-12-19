@@ -1,0 +1,4 @@
+# Ignore HyperFrames working folder & local OS/editor files
+video-project/
+.DS_Store
+Thumbs.db

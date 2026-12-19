@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Video introduction poster placeholder">
+  <rect width="1280" height="720" fill="#0b0c0e"/>
+  <line x1="0" y1="620" x2="1280" y2="620" stroke="#282c34" stroke-width="3"/>
+  <line x1="0" y1="636" x2="1280" y2="636" stroke="#ff2a3c" stroke-width="4" stroke-dasharray="28 18"/>
+  <circle cx="640" cy="320" r="58" fill="#ff2a3c"/>
+  <polygon points="626,294 672,320 626,346" fill="#ffffff"/>
+  <text x="640" y="430" text-anchor="middle" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#f4f4f0">30-SECOND VIDEO INTRODUCTION</text>
+  <text x="640" y="468" text-anchor="middle" font-family="ui-monospace, monospace" font-size="16" fill="#ffb800">ADD COMPRESSED MP4 AT videos/intro.mp4</text>
+</svg>
