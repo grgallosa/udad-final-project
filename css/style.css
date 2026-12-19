@@ -138,3 +138,8 @@ body {
   outline: 2px solid var(--color-amber);
   outline-offset: 3px;
 }
+
+/* Keep native audio controls dark to match the garage theme */
+.garage-audio {
+  color-scheme: dark;
+}

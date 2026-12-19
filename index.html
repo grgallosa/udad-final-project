@@ -504,6 +504,47 @@
                   />
                 </figure>
               </div>
+
+              <!-- Playable Montage Music Player -->
+              <div
+                class="rounded-2xl border border-[var(--color-border)] bg-[var(--color-surface)] p-4 shadow-xl"
+              >
+                <div class="mb-2.5 flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span
+                      class="inline-flex h-7 w-7 items-center justify-center rounded-md border border-[var(--color-accent)]/25 bg-[var(--color-accent-soft)] text-[var(--color-accent)]"
+                      aria-hidden="true"
+                    >
+                      <svg class="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M9 18V5l12-2v13" />
+                        <circle cx="6" cy="18" r="3" />
+                        <circle cx="18" cy="16" r="3" />
+                      </svg>
+                    </span>
+                    <div>
+                      <p class="font-display text-sm font-bold uppercase tracking-wide text-[var(--color-ink)]">
+                        Night Ride Montage
+                      </p>
+                      <p class="font-mono-label text-[10px] uppercase tracking-wider text-[var(--color-ink-muted)]">
+                        130 BPM &middot; Loop
+                      </p>
+                    </div>
+                  </div>
+                  <span class="font-mono-label rounded bg-[var(--color-amber-soft)] px-2 py-0.5 text-[10px] font-bold uppercase text-[var(--color-amber)]">
+                    Audio
+                  </span>
+                </div>
+                <audio
+                  controls
+                  loop
+                  preload="metadata"
+                  class="garage-audio h-9 w-full"
+                  aria-label="Play Night Ride Montage background music"
+                >
+                  <source src="audio/montage.mp3" type="audio/mpeg" />
+                  Your browser does not support the audio element.
+                </audio>
+              </div>
             </aside>
           </div>
         </div>
